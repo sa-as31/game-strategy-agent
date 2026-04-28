@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-strategy-agent"
+version = "0.1.0"
+description = "Game strategy agent with LangChain-based tool calling and retrieval."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "langchain>=1.0.0",
+  "langchain-openai>=0.3.9",
+]
+
+[project.scripts]
+game-strategy-agent = "src.game_strategy_agent.cli:main"
+
+[tool.setuptools]
+packages = ["src", "src.game_strategy_agent"]
